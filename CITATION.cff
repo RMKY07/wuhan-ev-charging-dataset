@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "Wuhan EV Charging Dataset"
+type: dataset
+version: 1.0.0
+date-released: 2026-03-20
+license: "CC-BY-4.0"
+authors:
+  - family-names: "Wang"
+    given-names: "Kaiyan"
+abstract: "A compact tabular dataset for electric vehicle charging infrastructure analysis in Wuchang District, Wuhan, China, including station metadata, occupancy time series, point-of-interest data, and community population data."
+keywords:
+  - "electric vehicles"
+  - "charging stations"
+  - "Wuhan"
+  - "Wuchang District"
+  - "transportation"
+  - "urban computing"
+  - "dataset"
